@@ -1,0 +1,11 @@
+[project]
+name = "treso-bot"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "discord-py>=2.3,<3.0",
+    "openpyxl>=3.1,<4.0",
+    "python-dotenv>=1.0,<2.0",
+]
